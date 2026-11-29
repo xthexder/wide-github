@@ -13,6 +13,13 @@ body:not(.wgh-disabled) .application-main .container-lg  {
   margin-left: 0px !important;
 }
 
+/* Dashboard/Feed (Nov 2026) */
+body:not(.wgh-disabled) .application-main .feed-content,
+body:not(.wgh-disabled) .application-main .feed-content .feed-main__universe
+{
+  max-width: none;
+}
+
 /* Repository home markdown-body (Nov 2026) */
 body:not(.wgh-disabled) .container-lg {
   max-width: none;
