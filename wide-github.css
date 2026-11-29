@@ -115,6 +115,11 @@ body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"]
   max-width: none;
 }
 
+/* New issue Create from Template (Nov 2026) */
+body:not(.wgh-disabled) div[class^='CreateIssueDialogContainer__'] {
+  max-width: none;
+}
+
 /* Commit list page */
 body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class^='prc-PageLayout-PageLayoutWrapper-'] {
   max-width: none;
