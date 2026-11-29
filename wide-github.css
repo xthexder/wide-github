@@ -103,6 +103,11 @@ body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"]
   max-width: none;
 }
 
+/* New issue page (Nov 2026) */
+body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class^='createPaneContainer__'] {
+  max-width: none;
+}
+
 /* Commit list page */
 body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class^='prc-PageLayout-PageLayoutWrapper-'] {
   max-width: none;
