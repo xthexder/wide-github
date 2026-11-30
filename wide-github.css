@@ -139,3 +139,8 @@ body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"]
 body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class^='prc-PageHeader-PageHeader-'] {
   max-width: none;
 }
+
+/* PR Page Sticky Title for Gecko base (May 2025) */
+body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class^='prc-PageHeader-TitleArea-']  {
+  min-width: 100%;
+}
