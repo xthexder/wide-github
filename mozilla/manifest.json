@@ -20,6 +20,11 @@
     "default_icon": "icons/icon.png",
     "default_title": "Toggle Wide GitHub"
   },
+  "commands": {
+    "_execute_browser_action": {
+      "description": "Activate the extension"
+    }
+  },
   "content_scripts": [
     {
       "matches": ["https://github.com/*", "https://gist.github.com/*"],
