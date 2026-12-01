@@ -32,5 +32,7 @@ To generate the user.js for Greasemonkey, run `make js`.
 
 The user.css can be built using `make css`.
 
-The chrome extension and firefox addon are identical and can be built using `make chrome`.
+The Chrome extension can be built with `make chrome-extension`
+
+The Firefox add-on can be built with `make mozilla-extension`
 
