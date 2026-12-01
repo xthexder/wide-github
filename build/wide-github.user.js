@@ -6,14 +6,14 @@
 // @description Change all GitHub repository and gist pages to be full width and dynamically sized.
 // @author      xthexder
 // @copyright   2013-2026, xthexder (https://github.com/xthexder)
-// @contributor Jason Frey (https://github.com/Fryguy)
 // @contributor Marti Martz (https://github.com/Martii)
+// @contributor Jason Frey (https://github.com/Fryguy)
 // @contributor Paul "Joey" Clark (https://github.com/joeytwiddle)
 // @contributor Robert Laverty (https://github.com/roblav96)
 // @contributor Amir Meimari (https://github.com/amirmeimari)
 // @contributor Ava Chow (https://github.com/achow101)
 // @license     MIT; https://raw.githubusercontent.com/xthexder/wide-github/master/LICENSE
-// @version     1.7.4
+// @version     1.8.0
 // @icon        https://raw.githubusercontent.com/xthexder/wide-github/master/icons/icon.png
 // @homepageURL https://github.com/xthexder/wide-github
 // @supportURL  https://github.com/xthexder/wide-github/issues
@@ -28,10 +28,32 @@ var styleSheet = "" +
 "body:not(.wgh-disabled) .application-main .container-xl {" +
   "max-width: none !important;" +
 "}" +
+// General full-page container (Nov 2026)
+"body:not(.wgh-disabled) .container-xl {" +
+  "max-width: none !important;" +
+"}" +
+
 // General content sub-container
 "body:not(.wgh-disabled) .application-main .container-lg  {" +
   "max-width: none !important;" +
   "margin-left: 0px !important;" +
+"}" +
+
+// Dashboard/Feed (Nov 2026)
+"body:not(.wgh-disabled) .application-main .feed-content," +
+"body:not(.wgh-disabled) .application-main .feed-content .feed-main__universe" +
+"{" +
+  "max-width: none;" +
+"}" +
+
+// Repository home markdown-body (Nov 2026)
+"body:not(.wgh-disabled) .container-lg {" +
+  "max-width: none;" +
+"}" +
+
+// Repository home and readme additional for Chromium base (Nov 2026)
+"body:not(.wgh-disabled) div[class^='prc-PageLayout-Content-']    {" +
+  "max-width: none;" +
 "}" +
 
 // Repository home sidebar
@@ -63,6 +85,10 @@ var styleSheet = "" +
 
 // Issue page
 "body:not(.wgh-disabled) #js-repo-pjax-container div[data-target=\"react-app.reactRoot\"] > div[class^='Box-sc-'] > div[class^='Box-sc-'] > div[class^='Box-sc-'] > div[class^='Box-sc-'] {" +
+  "max-width: none;" +
+"}" +
+// Issue page Title (Oct 2026)
+"body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] h1[class^='prc-PageHeader-Title-'] {" +
   "max-width: none;" +
 "}" +
 
@@ -100,9 +126,23 @@ var styleSheet = "" +
 "body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='ContentWrapper-module__contentContainer__'] {" +
   "max-width: none;" +
 "}" +
+// Issue page (Sep 2026)
+"body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='contentContainer'] {" +
+  "max-width: none;" +
+"}" +
 
 // New issue page
 "body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='IssueCreatePage-module__createPaneContainer-'] {" +
+  "max-width: none;" +
+"}" +
+
+// New issue page (Nov 2026)
+"body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='createPaneContainer__'] {" +
+  "max-width: none;" +
+"}" +
+
+// New issue Create from Template (Nov 2026)
+"body:not(.wgh-disabled) div[class^='CreateIssueDialogContainer__'] {" +
   "max-width: none;" +
 "}" +
 
@@ -111,9 +151,24 @@ var styleSheet = "" +
   "max-width: none;" +
 "}" +
 
+// PR list page HeaderInner (Nov 2026)
+"body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='HeaderInner'] {" +
+  "max-width: none;" +
+"}" +
+
 // PR Page (May 2026)
 "body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='prc-PageLayout-ContentWrapper'] {" +
   "max-width: none;" +
+"}" +
+
+// PR Page Title (Nov 2026)
+"body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='prc-PageHeader-PageHeader-'] {" +
+  "max-width: none;" +
+"}" +
+
+// PR Page Sticky Title for Gecko base (May 2025)
+"body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='prc-PageHeader-TitleArea-']  {" +
+  "min-width: 100%;" +
 "}" +
 
 "";

@@ -10,7 +10,8 @@ Installing
 
 As a Chrome Extension:
 
-The Chrome extension can be installed from the [Chrome Web Store](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj)
+The Chrome extension was removed from the Chrome Web Store in Sept 2026 due to a trademark claim submitted by Tracer.AI on behalf of Microsoft. No response was ever received from Tracer, and Google's policy requires their authorization to reinstate the extension.  
+The Chrome version can be installed manually from the [Releases Page](https://github.com/xthexder/wide-github/releases)
 
 As a Firefox Addon:
 

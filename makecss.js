@@ -11,8 +11,8 @@ var header = "" +
 "@description  " + manifest["description"] + "\n" +
 "@author       xthexder\n" +
 "@copyright    2013-2026, xthexder (https://github.com/xthexder)\n" +
-"@contributor  Jason Frey (https://github.com/Fryguy)\n" +
 "@contributor  Marti Martz (https://github.com/Martii)\n" +
+"@contributor  Jason Frey (https://github.com/Fryguy)\n" +
 "@contributor  Paul \"Joey\" Clark (https://github.com/joeytwiddle)\n" +
 "@contributor  Robert Laverty (https://github.com/roblav96)\n" +
 "@contributor  Amir Meimari (https://github.com/amirmeimari)\n" +
