@@ -21,9 +21,7 @@
     "default_title": "Toggle Wide GitHub"
   },
   "commands": {
-    "_execute_browser_action": {
-      "description": "Activate the extension"
-    }
+    "_execute_browser_action": {}
   },
   "content_scripts": [
     {
