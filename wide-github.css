@@ -125,6 +125,11 @@ body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"]
   max-width: none;
 }
 
+/* Commit page (Dec 2026) */
+body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class*="commit-discussion-comments__"] {
+  max-width: none;
+}
+
 /* PR list page HeaderInner (Nov 2026) */
 body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class^='HeaderInner'] {
   max-width: none;
