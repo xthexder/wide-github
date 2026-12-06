@@ -13,10 +13,12 @@
 // @contributor Amir Meimari (https://github.com/amirmeimari)
 // @contributor Ava Chow (https://github.com/achow101)
 // @license     MIT; https://raw.githubusercontent.com/xthexder/wide-github/master/LICENSE
-// @version     1.8.0
+// @version     1.8.1
 // @icon        https://raw.githubusercontent.com/xthexder/wide-github/master/icons/icon.png
 // @homepageURL https://github.com/xthexder/wide-github
 // @supportURL  https://github.com/xthexder/wide-github/issues
+// @updateURL   https://raw.githubusercontent.com/xthexder/wide-github/master/build/wide-github.user.js
+// @downloadURL https://raw.githubusercontent.com/xthexder/wide-github/master/build/wide-github.user.js
 // @match       https://github.com/*
 // @match       https://gist.github.com/*
 // @grant       none
@@ -148,6 +150,11 @@ var styleSheet = "" +
 
 // Commit list page
 "body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class^='prc-PageLayout-PageLayoutWrapper-'] {" +
+  "max-width: none;" +
+"}" +
+
+// Commit page (Dec 2026)
+"body:not(.wgh-disabled) .application-main div[data-target=\"react-app.reactRoot\"] div[class*=\"commit-discussion-comments__\"] {" +
   "max-width: none;" +
 "}" +
 
