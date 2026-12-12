@@ -66,6 +66,11 @@ body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"]
   max-width: none;
 }
 
+/* Issue page coming from Notifications or Dashboard (Dec 2026) */
+body:not(.wgh-disabled) div[class^='NotificationShelfLayout-module_']  div[class^='ContentWrapper-module_'] {
+  max-width: none;
+}
+
 /* New React layout (2025) */
 
 /* Issues list page */
