@@ -66,6 +66,11 @@ body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"]
   max-width: none;
 }
 
+/* Issue page coming from Notifications or Dashboard (Dec 2026) */
+body:not(.wgh-disabled) div[class^='NotificationShelfLayout-module_']  div[class^='ContentWrapper-module_'] {
+  max-width: none;
+}
+
 /* New React layout (2025) */
 
 /* Issues list page */
@@ -125,8 +130,13 @@ body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"]
   max-width: none;
 }
 
-/* Commit page (Dec 2026) */
+/* Commit page for Chromium base (Dec 2026) */
 body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class*="commit-discussion-comments__"] {
+  max-width: none;
+}
+
+/* Commit page line comment (Dec 2026) */
+body:not(.wgh-disabled) .application-main div[data-target="react-app.reactRoot"] div[class^="markersWrapper__"] {
   max-width: none;
 }
 
